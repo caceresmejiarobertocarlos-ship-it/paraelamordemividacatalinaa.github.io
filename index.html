@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💖 Para Mi Amor 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg,#ffb3c6,#ff99bb,#ffe6f2);
+        color: #7a0033;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    header {
+        padding: 40px 20px;
+        font-size: 3rem;
+        font-weight: bold;
+        text-shadow: 0 0 15px #ff5a8a;
+        animation: latidos 2s infinite;
+    }
+    @keyframes latidos {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+        100% { transform: scale(1); }
+    }
+
+    .botones {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        max-width: 400px;
+        margin: auto;
+    }
+
+    button {
+        padding: 18px;
+        background: #ff5a8a;
+        border: none;
+        border-radius: 20px;
+        color: white;
+        font-size: 1.2rem;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 5px 20px rgba(255,0,90,0.4);
+    }
+    button:hover {
+        transform: scale(1.1);
+        background: #ff2a6d;
+        box-shadow: 0 8px 25px rgba(255,0,90,0.6);
+    }
+
+    .seccion {
+        display: none;
+        padding: 25px;
+        animation: fadeIn 1s;
+    }
+    @keyframes fadeIn {
+        from { opacity:0; transform: translateY(20px); }
+        to { opacity:1; transform: translateY(0); }
+    }
+
+    img {
+        width: 90%;
+        max-width: 350px;
+        border-radius: 25px;
+        margin: 15px 0;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        cursor: pointer;
+        transition: transform 0.3s;
+    }
+    img:hover {
+        transform: scale(1.05);
+    }
+
+    .volver {
+        background:#b3004d;
+        margin-top:20px;
+    }
+
+    /* Corazones flotando */
+    .corazon {
+        position: fixed;
+        color: #ff2a6d;
+        font-size: 2rem;
+        animation: flotar 6s linear infinite;
+        opacity: 0.8;
+        user-select: none;
+    }
+    @keyframes flotar {
+        0% { transform: translateY(100vh) translateX(0); }
+        100% { transform: translateY(-10vh) translateX(50px); }
+    }
+
+    .brillo {
+        animation: brillo 2s infinite alternate;
+    }
+    @keyframes brillo {
+        0% { text-shadow: 0 0 5px #fff; }
+        100% { text-shadow: 0 0 20px #fff; }
+    }
+
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+        text-shadow: 0 0 8px #ff99bb;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.5;
+    }
+
+    /* GALERÍA DE FOTOS EN MOMENTOS JUNTOS */
+    .galeria {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+        justify-items: center;
+        margin-top: 20px;
+    }
+    .galeria img {
+        height: 200px; /* misma altura */
+        object-fit: cover;
+        border-radius: 20px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        cursor: pointer;
+        transition: transform 0.3s;
+    }
+    .galeria img:hover {
+        transform: scale(1.05);
+    }
+
+    /* LIGHTBOX SOLO PARA MOMENTOS JUNTOS */
+    #lightbox {
+        position: fixed;
+        display: none;
+        top:0;
+        left:0;
+        width: 100%;
+        height:100%;
+        background: rgba(0,0,0,0.8);
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+    }
+    #lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 20px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+    }
+
+</style>
+</head>
+<body>
+
+<header class="brillo">💖 Para Ti, Mi Amor 💖</header>
+
+<div class="botones">
+    <button onclick="mostrar('seccion1')">💌 Mensaje Para Catin</button>
+    <button onclick="mostrar('seccion2')">😍 Memes Románticos</button>
+    <button onclick="mostrar('seccion3')">🎁 Sorpresa Interactiva</button>
+    <button onclick="mostrar('seccion4')">📸 Momentos Juntos</button>
+    <button onclick="mostrar('seccion5')">💖 Galería de Corazones</button>
+</div>
+
+<!-- SECCIONES -->
+<div id="seccion1" class="seccion">
+    <h2>💗 Mensaje Para Ti 💗</h2>
+    <p>Mi amor eres muy increible y lo sabes, cada dia que paso contigo me enamoro aun mas.
+        solo quiero que sepas que sos el amor de mi vida porfavor no dejes que nada te detenga
+        sigue haci cumple todos tus objetivos y metas mi amor. tu eres una chica increible
+        fuerte e inteligente. nunca dejes de serlo mi amor, estoy muy orgulloso de ti. te amo mi niña bella
+        te amo de aki hasta el sol mi niña hermosa nunca lo olvides. estare siempre para ti, en cualquier momento
+        en cualquier lugar, estare cuidandote como mi niña que siempre quise tener. te amo mucho mi niña hermosa
+        y espero que te guste este mensajito aksajskaj ti kiro :3💕</p>
+    <img src="https://imgur.com/JoC2wFb.jpg">
+    <img src="https://imgur.com/vKgFVex.jpg">
+    <img src="https://imgur.com/ZSPyy9t.jpg">
+    <img src="https://imgur.com/C5zcAhu.jpg">
+    <img src="https://imgur.com/eW96oPc.jpg">
+    <img src="https://imgur.com/EUoVptM.jpg">
+    <img src="https://imgur.com/fqSCDAy.jpg">
+    <img src="https://imgur.com/Kb5wJ4j.jpg">
+    <img src="https://imgur.com/fpTEQlM.jpg">
+    <img src="https://imgur.com/IUUg9Dk.jpg">
+
+
+    <button class="volver" onclick="volver()">Volver</button>
+</div>
+
+<div id="seccion2" class="seccion">
+    <h2>🤣 Videos 😍</h2>
+    
+    <video width="350" height="200" controls>
+        <source src="https://drive.google.com/uc?export=download&id=1a2b3c4d5e6f7g8h9" type="video/mp4">
+        Tu navegador no soporta videos HTML5.
+    </video>
+
+    <video width="350" height="200" controls>
+        <source src="https://drive.google.com/uc?export=download&id=9h8g7f6e5d4c3b2a1" type="video/mp4">
+        Tu navegador no soporta videos HTML5.
+    </video>
+
+    <p>Disfruta estos videos románticos que te preparé 💘</p>
+    <button class="volver" onclick="volver()">Volver</button>
+</div>
+
+<div id="seccion4" class="seccion">
+    <h2>📸 Momentos Juntos 📸</h2>
+        <p>Nunca voy a olvidar estos hermosos recuerdos junto a ti, no puse todos pero son las mas bontias
+            a tu lado mi vida bella hermosa :D 💕</p>
+    <div class="galeria">
+        <img src="https://imgur.com/MOSMMlq.jpg">
+        <img src="https://imgur.com/LOiOQMw.jpg">
+        <img src="https://imgur.com/rSQdcj5.jpg">
+        <img src="https://imgur.com/C67ednO.jpg">
+        <img src="https://imgur.com/HQbzok6.jpg">
+        <img src="https://imgur.com/hsdxNeQ.jpg">
+        <img src="https://imgur.com/u01bwal.jpg">
+        <img src="https://imgur.com/C5zcAhu.jpg">
+        <img src="https://imgur.com/vmpAO4u.jpg">
+    </div>
+    <button class="volver" onclick="volver()">Volver</button>
+</div>
+
+<div id="seccion5" class="seccion">
+    <h2>💖 Lluvia de Corazones 💖</h2>
+    <p>Mira cómo llueven los corazones solo para ti mi amor, ese es mi amor hacia a ti :D 😍</p>
+    <button class="volver" onclick="volver()">Volver</button>
+</div>
+
+<!-- LIGHTBOX SOLO PARA MOMENTOS JUNTOS -->
+<div id="lightbox" onclick="cerrarLightbox()">
+    <img id="lightbox-img" src="">
+</div>
+
+<script>
+// Corazones flotantes
+for (let i=0;i<20;i++){
+    let c = document.createElement('div');
+    c.innerHTML = '❤️';
+    c.classList.add('corazon');
+    c.style.left = Math.random()*100 + 'vw';
+    c.style.fontSize = (20 + Math.random()*30) + 'px';
+    c.style.animationDuration = (4 + Math.random()*4) + 's';
+    document.body.appendChild(c);
+}
+
+// Funciones de interactividad
+function mostrar(id){
+    document.querySelectorAll('.seccion').forEach(s => s.style.display='none');
+    document.getElementById(id).style.display='block';
+}
+
+function volver(){
+    document.querySelectorAll('.seccion').forEach(s => s.style.display='none');
+}
+
+function revelarMensaje(){
+    document.getElementById('mensajeSecreto').style.display='block';
+}
+
+// Lightbox SOLO PARA MOMENTOS JUNTOS
+const galeriaImgs = document.querySelectorAll('#seccion4 .galeria img');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+
+galeriaImgs.forEach(img => {
+    img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.style.display = 'flex';
+    });
+});
+
+function cerrarLightbox(){
+    lightbox.style.display = 'none';
+}
+</script>
+
+</body>
+</html>
